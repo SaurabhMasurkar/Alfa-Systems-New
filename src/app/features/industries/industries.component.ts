@@ -19,7 +19,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           </div>
           <h2>Industries We Serve</h2>
           <p>
-            Tailored tank sanitation protocols and industrial cleaning equipment engineered to satisfy sector-specific hygiene, compliance, and shutdown constraints.
+            Tailored mechanized water tank cleaning services designed for residential societies, commercial towers, and industrial storage tanks across Mumbai and MMR.
           </p>
         </div>
 

@@ -209,7 +209,7 @@ export class FloatingCtasComponent {
   constructor(private whatsAppService: WhatsAppService) {}
 
   openWhatsApp(): void {
-    const defaultMsg = `Hello Alfa Cleaning Systems, I am visiting your website and would like to enquire about your services and machinery solutions.`;
+    const defaultMsg = `Hello Alfa Cleaning Systems, I am visiting your website and would like to enquire about your water tank cleaning services.`;
     this.whatsAppService.openChat(defaultMsg);
   }
 

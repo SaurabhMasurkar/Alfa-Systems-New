@@ -242,23 +242,23 @@ import { IconComponent } from '../icon/icon.component';
 
     /* Logo Container */
     .brand-logo {
-      display: flex;
+      display: inline-flex;
       align-items: center;
+      width: fit-content;
       text-decoration: none;
       flex-shrink: 0;
 
       .logo-img {
-        height: 52px;
-        max-width: 240px;
+        height: 50px;
         width: auto;
+        display: block;
         object-fit: contain;
       }
     }
 
     @media (max-width: 480px) {
       .brand-logo .logo-img {
-        height: 42px;
-        max-width: 180px;
+        height: 44px;
       }
     }
 

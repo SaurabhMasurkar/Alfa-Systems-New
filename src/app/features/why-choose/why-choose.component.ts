@@ -19,7 +19,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           </div>
           <h2>Why Choose Alfa Cleaning Systems?</h2>
           <p>
-            Combining two decades of operational experience with specialized high-pressure machinery to deliver unmatched drinking water hygiene and equipment reliability.
+            Combining nearly two decades of field experience with specialized high-pressure cleaning systems to deliver thorough, reliable water tank cleaning.
           </p>
         </div>
 
@@ -57,8 +57,8 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           <div class="trust-badge-item">
             <app-icon name="leaf" [size]="22"></app-icon>
             <div class="badge-meta">
-              <strong>Potable Safe Sanitization</strong>
-              <span>Food-Grade Disinfection &amp; UV-C</span>
+              <strong>Pure Water-Jet Cleaning</strong>
+              <span>Zero Harsh Chemical Residue</span>
             </div>
           </div>
         </div>

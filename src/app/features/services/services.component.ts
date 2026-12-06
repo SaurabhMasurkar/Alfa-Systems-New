@@ -21,7 +21,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           </div>
           <h2>Professional Water Storage Tank Cleaning</h2>
           <p>
-            Certified, 100% mechanized sanitization solutions for housing societies, commercial towers, municipal reservoirs, and industrial plants across Mumbai and MMR.
+            Reliable, 100% mechanized water tank cleaning solutions for housing societies, commercial towers, large reservoirs, and industrial plants across Mumbai and MMR.
           </p>
         </div>
 
@@ -109,9 +109,9 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
         <!-- Prominent Conversion Banner -->
         <div class="service-cta-banner">
           <div class="banner-content">
-            <div class="banner-badge">HYGIENE &amp; SAFETY GUARANTEED</div>
+            <div class="banner-badge">RELIABLE MECHANIZED CLEANING</div>
             <h3>Need Professional Tank Cleaning for Your Society or Facility?</h3>
-            <p>Our team conducts comprehensive pre-cleaning water inspection, structured scheduling, and issues formal hygiene completion certificates.</p>
+            <p>Our team conducts pre-cleaning site inspection, structured scheduling, and provides clear post-cleaning completion reports.</p>
           </div>
           <div class="banner-actions">
             <a href="#contact" class="btn btn-primary btn-lg" (click)="scrollTo('#contact', $event)">
@@ -121,6 +121,10 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
             <a [href]="'tel:' + company.contact.primaryPhone" class="btn btn-outline-white btn-lg">
               <app-icon name="phone" [size]="18"></app-icon>
               <span>Call {{ company.contact.primaryPhone }}</span>
+            </a>
+            <a [href]="'tel:' + company.contact.secondaryPhone" class="btn btn-outline-white btn-lg">
+              <app-icon name="phone" [size]="18"></app-icon>
+              <span>Call {{ company.contact.secondaryPhone }}</span>
             </a>
           </div>
         </div>
@@ -199,6 +203,8 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           width: 100%;
           height: 100%;
           object-fit: cover;
+          object-position: center 35%;
+          image-orientation: from-image;
           transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
         }
 

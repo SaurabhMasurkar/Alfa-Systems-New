@@ -38,11 +38,11 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
               <!-- Partners Direct Contacts -->
               <div class="partners-block">
                 <div class="partner-item">
-                  <div class="p-icon whatsapp-accent">
-                    <app-icon name="whatsapp" [size]="18"></app-icon>
+                  <div class="p-icon">
+                    <app-icon name="phone" [size]="18"></app-icon>
                   </div>
                   <div class="p-info">
-                    <span class="p-role">Operations &amp; Managing Partner (Primary WhatsApp)</span>
+                    <span class="p-role">Founding Partner</span>
                     <strong class="p-name">Mr. Dinesh Satavase</strong>
                     <div class="p-nums">
                       <a href="tel:+919821210247">+91 9821210247</a>
@@ -53,11 +53,11 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                 </div>
 
                 <div class="partner-item">
-                  <div class="p-icon">
-                    <app-icon name="phone" [size]="18"></app-icon>
+                  <div class="p-icon whatsapp-accent">
+                    <app-icon name="whatsapp" [size]="18"></app-icon>
                   </div>
                   <div class="p-info">
-                    <span class="p-role">Founding Partner</span>
+                    <span class="p-role">Operations &amp; Managing Partner (Primary WhatsApp)</span>
                     <strong class="p-name">Mr. Padmakar Nimbalkar</strong>
                     <div class="p-nums">
                       <a href="tel:+919821620247">+91 9821620247</a>
@@ -186,7 +186,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                       #phoneNumber="ngModel"
                       required
                       pattern="[0-9]{10,12}"
-                      placeholder="e.g. 9821210247"
+                      placeholder="e.g. 9821620247"
                       class="form-control"
                       [class.is-invalid]="phoneNumber.invalid && (phoneNumber.dirty || phoneNumber.touched || formAttempted)">
                     <span class="error-msg" *ngIf="phoneNumber.invalid && (phoneNumber.dirty || phoneNumber.touched || formAttempted)">
@@ -244,10 +244,10 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                       <option value="Overhead RCC Tank Cleaning">Overhead Rooftop RCC Tank Cleaning</option>
                       <option value="Both Overhead & Underground Tanks">Both Overhead &amp; Underground Tanks (Full Society Package)</option>
                       <option value="Settling Tank Cleaning">Settling Tank Cleaning &amp; Sludge Evacuation</option>
-                      <option value="Municipal ESR / GSR Reservoir">Municipal / Large ESR &amp; GSR Reservoir</option>
+                      <option value="ESR & GSR Water Reservoir">ESR &amp; GSR Water Reservoir Cleaning</option>
                       <option value="Open Well Cleaning">Open Well Cleaning &amp; Silt Dredging</option>
                       <option value="Septic Tank Cleaning">Mechanized Septic Tank Cleaning</option>
-                      <option value="Polymer Waterproofing">Structural Tank Polymer Waterproofing</option>
+                      <option value="Commercial Floor Cleaning">Commercial &amp; Industrial Floor Cleaning</option>
                       <option value="Building Terrace Cleaning">Building Terrace Cleaning &amp; Moss Removal</option>
                     </select>
                     <span class="error-msg" *ngIf="serviceType.invalid && (serviceType.dirty || serviceType.touched || formAttempted)">
@@ -288,7 +288,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                     name="message"
                     [(ngModel)]="formData.message" 
                     rows="3"
-                    placeholder="Mention preferred date (weekdays/weekend), water supply schedule, or any existing leakage/sediment issues..."
+                    placeholder="Mention preferred date (weekdays/weekend), water supply schedule, or any heavy sediment/cleaning requirements..."
                     class="form-control"></textarea>
                 </div>
 

@@ -18,7 +18,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           </div>
           <h2>Frequently Asked Questions</h2>
           <p>
-            Key details regarding our mechanized tank cleaning procedures, water outage mitigation, and machinery supply.
+            Key details regarding our mechanized tank cleaning procedures, water outage mitigation, and GST billing.
           </p>
         </div>
 

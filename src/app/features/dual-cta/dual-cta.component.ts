@@ -16,7 +16,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
             <app-icon name="arrow-right" [size]="14"></app-icon>
             <span>START YOUR SERVICE ENQUIRY</span>
           </div>
-          <h2>Ready to Restore Pure, Hygienic Water to Your Property?</h2>
+          <h2>Ready to Schedule Professional Tank Cleaning for Your Property?</h2>
           <p>
             Join 108+ leading organizations and premier housing societies across Mumbai, Thane, Navi Mumbai &amp; Palghar that trust Alfa Cleaning Systems.
           </p>
@@ -41,7 +41,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
             <ul class="cta-checklist">
               <li><app-icon name="check" [size]="16"></app-icon> Free pre-cleaning site inspection across Mumbai</li>
               <li><app-icon name="check" [size]="16"></app-icon> Prior scheduling &amp; notice format for residents</li>
-              <li><app-icon name="check" [size]="16"></app-icon> Formal society hygiene completion certificate</li>
+              <li><app-icon name="check" [size]="16"></app-icon> Post-cleaning visual check &amp; completion report</li>
             </ul>
 
             <div class="cta-button-group">
@@ -69,13 +69,13 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
             
             <h3>2. Commercial Towers, PSUs &amp; Hospitals</h3>
             <p>
-              Turnkey contractor support for high-capacity sumps, hospital emergency tanks, municipal ESR/GSR reservoirs, and clarifier basins.
+              Turnkey contractor support for high-capacity sumps, hospital water tanks, ESR/GSR water reservoirs, and clarifier basins.
             </p>
 
             <ul class="cta-checklist">
               <li><app-icon name="check" [size]="16"></app-icon> Trained crews with multi-gas confined space safety</li>
               <li><app-icon name="check" [size]="16"></app-icon> Capability for 1 Lakh to 50+ Lakh Litre reservoirs</li>
-              <li><app-icon name="check" [size]="16"></app-icon> Formal GST tax invoices &amp; compliance reports</li>
+              <li><app-icon name="check" [size]="16"></app-icon> Formal GST tax invoices &amp; completion reports</li>
             </ul>
 
             <div class="cta-button-group">

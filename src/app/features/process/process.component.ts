@@ -19,7 +19,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           </div>
           <h2>Our 6-Stage Mechanized Tank Cleaning Process</h2>
           <p>
-            Eliminating harmful bio-sludge and waterborne pathogens through calibrated physical pressure and UV-C radiation — zero manual scavenging, zero pipe blockages.
+            Eliminating settled mud, silt, algae, and slime through calibrated high-pressure water jetting and vacuum slurry extraction — zero manual scavenging, zero pipe blockages.
           </p>
         </div>
 
@@ -73,23 +73,18 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                 </tr>
                 <tr>
                   <td class="param-name">Sludge &amp; Silt Removal</td>
-                  <td class="manual-val">Manual cloth wiping; leaves 30-40% compacted dirt and microscopic biofilm behind.</td>
+                  <td class="manual-val">Manual cloth wiping; leaves compacted mud, scale, and sediment behind.</td>
                   <td class="alfa-val">Industrial wet slurry vacuum extractors completely evacuate dense bottom mud.</td>
                 </tr>
                 <tr>
                   <td class="param-name">Wall &amp; Ceiling Cleaning</td>
                   <td class="manual-val">Wire or plastic hand brushes; scratches tank walls and cannot reach ceiling soffits.</td>
-                  <td class="alfa-val">150 to 250 Bar rotary hydro-jets strip algae, calcium crust, and mold safely.</td>
+                  <td class="alfa-val">High-pressure rotary hydro-jets strip algae, calcium crust, and dirt safely.</td>
                 </tr>
                 <tr>
-                  <td class="param-name">Chemical Safety</td>
-                  <td class="manual-val">Bleaching powder or crude chlorine leaving hazardous pungent chemical smells.</td>
-                  <td class="alfa-val">Non-toxic, food-grade antimicrobial agents certified for potable drinking reservoirs.</td>
-                </tr>
-                <tr>
-                  <td class="param-name">Final Pathogen Sterilization</td>
-                  <td class="manual-val">None. Residual bacteria multiply within hours after tank refill.</td>
-                  <td class="alfa-val">253.7nm UV-C germicidal irradiation destroys 99.9% of bacteria, viruses, and cysts.</td>
+                  <td class="param-name">Surface &amp; Pipe Protection</td>
+                  <td class="manual-val">Crude bleaching powder or wire scraping can corrode pipes and leave chemical smells.</td>
+                  <td class="alfa-val">High-pressure fresh water jetting cleans concrete &amp; plastic surfaces with zero harsh chemical residue.</td>
                 </tr>
               </tbody>
             </table>

@@ -126,7 +126,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
         <div class="society-invite-banner">
           <div class="invite-content">
             <h3>Is Your Housing Society or Facility Scheduled for Water Tank Cleaning?</h3>
-            <p>We provide structured pre-cleaning notices, twin-compartment non-disruption execution, and formal municipal/audit clearance certificates.</p>
+            <p>We provide structured pre-cleaning notices, twin-compartment non-disruption execution, and post-cleaning completion reports.</p>
           </div>
           <div class="invite-action">
             <a href="#contact" class="btn btn-primary btn-lg" (click)="scrollTo('#contact', $event)">

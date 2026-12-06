@@ -50,7 +50,6 @@ export interface CompanyInfo {
     referenceUrl: string;
   };
   socialLinks?: {
-    indiamart?: string;
     whatsapp?: string;
   };
 }

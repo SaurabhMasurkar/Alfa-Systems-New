@@ -12,8 +12,8 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
       <!-- Dark Industrial Backdrop Overlay -->
       <div class="hero-backdrop">
         <img 
-          src="assets/images/services/underground-real.jpg" 
-          alt="Alfa Cleaning Systems Real On-Site Tank Dewatering Operations" 
+          src="assets/images/real-photos/underground-13.jpeg" 
+          alt="Alfa Cleaning Systems Real On-Site Tank Cleaning Operations" 
           class="hero-bg-img"
           loading="eager"
           fetchpriority="high">
@@ -30,11 +30,11 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           </div>
 
           <h1 class="hero-title">
-            Professional <span class="highlight">Mechanized</span> Water Tank Cleaning &amp; <span class="highlight-cyan">Sanitation</span>
+            Professional <span class="highlight">Mechanized</span> Water Tank <span class="highlight-cyan">Cleaning Services</span>
           </h1>
 
           <p class="hero-subtitle">
-            Alfa Cleaning Systems is Mumbai's trusted service provider for scientific water storage tank cleaning. Trusted by Reserve Bank of India, Western Railway, HPCL, BPCL, Siemens, Jaslok Hospital, and 108+ leading institutions and residential societies.
+            Alfa Cleaning Systems is Mumbai's trusted service provider for mechanized water storage tank cleaning. Trusted by Reserve Bank of India, Western Railway, HPCL, BPCL, Siemens, Jaslok Hospital, and 108+ leading institutions and residential societies.
           </p>
 
           <div class="hero-actions">
@@ -59,7 +59,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
             </div>
             <div class="trust-item">
               <app-icon name="leaf" [size]="18"></app-icon>
-              <span>Potassium Permanganate Wash</span>
+              <span>High-Pressure Hydro-Jet Wash</span>
             </div>
           </div>
         </div>
@@ -83,7 +83,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
               <ul class="gateway-features">
                 <li><app-icon name="check" [size]="16"></app-icon> Twin-Compartment Non-Disruption</li>
                 <li><app-icon name="check" [size]="16"></app-icon> Fast High-Power Dewatering Pumps</li>
-                <li><app-icon name="check" [size]="16"></app-icon> Formal Society Audit Certificate</li>
+                <li><app-icon name="check" [size]="16"></app-icon> Post-Cleaning Completion Report</li>
               </ul>
               <a href="#services" class="btn btn-primary btn-full" (click)="scrollTo('#services', $event)">
                 <span>Explore Society Packages</span>
@@ -91,18 +91,18 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
               </a>
             </div>
 
-            <!-- Gateway 2: Commercial & Govt Bodies -->
+            <!-- Gateway 2: Commercial & Industrial -->
             <div class="gateway-card card-commercial">
               <div class="gateway-tag commercial-tag">FOR PSUS, CORPORATES &amp; HOSPITALS</div>
               <div class="gateway-icon commercial-icon">
                 <app-icon name="shield-check" [size]="28"></app-icon>
               </div>
-              <h4>Commercial &amp; Municipal Reservoirs</h4>
-              <p>Industrial clarifiers, municipal ESR/GSR reservoirs, hospital emergency sumps, and open well de-silting.</p>
+              <h4>Commercial &amp; Large Reservoirs</h4>
+              <p>Industrial clarifiers, ESR/GSR water reservoirs, hospital emergency sumps, and open well de-silting.</p>
               <ul class="gateway-features">
                 <li><app-icon name="check" [size]="16"></app-icon> Up to 5+ Million Litre Reservoirs</li>
                 <li><app-icon name="check" [size]="16"></app-icon> Multi-Gas Confined Space Safety</li>
-                <li><app-icon name="check" [size]="16"></app-icon> GST Tax Invoicing &amp; Compliance</li>
+                <li><app-icon name="check" [size]="16"></app-icon> GST Tax Invoicing &amp; Billing</li>
               </ul>
               <a href="#contact" class="btn btn-outline-white btn-full" (click)="scrollTo('#contact', $event)">
                 <span>Request Commercial Estimate</span>
@@ -133,7 +133,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
           <div class="stat-divider"></div>
           <div class="stat-box">
             <span class="stat-number">100%</span>
-            <span class="stat-label">Mechanized Sanitation</span>
+            <span class="stat-label">Mechanized Cleaning</span>
           </div>
           <div class="stat-divider"></div>
           <div class="stat-box">

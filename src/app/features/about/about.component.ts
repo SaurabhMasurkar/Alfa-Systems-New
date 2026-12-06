@@ -21,7 +21,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                 loading="lazy">
               <div class="experience-badge">
                 <span class="exp-number">18+</span>
-                <span class="exp-text">Years of Trusted Water Tank Sanitation &amp; Hygiene</span>
+                <span class="exp-text">Years of Trusted Water Tank Cleaning Expertise</span>
               </div>
             </div>
 
@@ -46,7 +46,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                 </div>
                 <div class="cred-item">
                   <span class="cred-label">Key Leadership</span>
-                  <span class="cred-val">Padmakar Nimbalkar &amp; Dinesh Satavase</span>
+                  <span class="cred-val">Dinesh Satavase &amp; Padmakar Nimbalkar</span>
                 </div>
               </div>
             </div>
@@ -59,14 +59,14 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
               <span>ABOUT ALFA CLEANING SYSTEMS</span>
             </div>
 
-            <h2>Mumbai's Trusted Specialist in Mechanized Water Storage Tank Sanitation</h2>
+            <h2>Mumbai's Trusted Specialist in Mechanized Water Storage Tank Cleaning</h2>
 
             <p class="lead-text">
-              Established in 2006, <strong>Alfa Cleaning Systems</strong> is a premier specialized service provider dedicated exclusively to mechanized water storage tank cleaning, sludge evacuation, well dredging, and structural waterproofing.
+              Established in 2006, <strong>Alfa Cleaning Systems</strong> is a premier specialized service provider dedicated exclusively to mechanized water storage tank cleaning, high-pressure washing, sludge evacuation, and open well cleaning.
             </p>
 
             <p>
-              We believe pure drinking water is fundamental to human health. Conventional manual scrubbing leaves up to 40% of bacterial biofilm, harmful algae spores, and heavy sediments untouched at the tank bottom. Alfa Cleaning Systems deploys scientific mechanization using high-pressure jet washers with potassium permanganate, heavy-duty sludge pumps, and industrial wet-slurry vacuum extractors.
+              We believe clean water storage is essential for every home and workplace. Conventional manual scrubbing leaves heavy bottom mud, algae deposits, and settled sediments untouched. Alfa Cleaning Systems deploys scientific mechanization using high-pressure jet washers, heavy-duty dewatering &amp; sludge pumps, and industrial wet-slurry vacuum extractors.
             </p>
 
             <!-- Dual Offices Overview -->
@@ -100,7 +100,7 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
               </div>
               <div class="commit-item">
                 <app-icon name="check" [size]="18"></app-icon>
-                <span>Potable drinking water hygiene certified</span>
+                <span>Thorough sludge, scale &amp; algae removal</span>
               </div>
               <div class="commit-item">
                 <app-icon name="check" [size]="18"></app-icon>

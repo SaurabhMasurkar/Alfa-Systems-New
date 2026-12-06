@@ -3,33 +3,33 @@ import { WhyChooseItem } from '../models/company.model';
 export const WHY_CHOOSE_DATA: WhyChooseItem[] = [
   {
     title: '18+ Years of Proven Industry Experience',
-    description: 'Established in 2006, Alfa Cleaning Systems brings nearly two decades of specialized operational expertise in mechanized tank cleaning and industrial sanitation across Maharashtra and beyond.',
+    description: 'Established in 2006, Alfa Cleaning Systems brings nearly two decades of specialized operational expertise in mechanized water tank cleaning across Maharashtra.',
     icon: 'award',
     badge: 'Est. 2006'
   },
   {
-    title: 'Dual Specialization: Services & Machinery',
-    description: 'Unlike generic cleaning contractors, we engineer, deploy, and supply professional high-pressure machines, specialized hoses, and slurry pumps — ensuring superior technological superiority in every project.',
+    title: 'Dedicated Tank Cleaning Service Specialist',
+    description: 'We operate exclusively as a hands-on mechanized tank cleaning service provider, deploying our own high-pressure jet washers, submersible pumps, and slurry vacuum extractors on every project.',
     icon: 'cogs',
-    badge: 'Dual Expertise'
+    badge: 'Service Specialist'
   },
   {
-    title: '100% Mechanized 6-Stage Scientific Process',
-    description: 'Our proprietary multi-stage cleaning methodology replaces obsolete manual scrubbing with calibrated high-pressure water jetting, industrial slurry suction, and UV-C germicidal sterilization.',
+    title: '100% Mechanized 6-Stage Cleaning Process',
+    description: 'Our structured 6-stage cleaning methodology replaces obsolete manual scrubbing with submersible dewatering, calibrated high-pressure water jetting, and industrial slurry vacuum suction.',
     icon: 'shield-check',
     badge: 'Zero Scavenging'
   },
   {
-    title: 'Zero Chemical Contamination & Eco-Safe',
-    description: 'We prioritize drinking water safety using food-grade, biodegradable sanitizers and pure physical UV radiation that leaves zero carcinogenic byproducts, taste, or odor in stored water.',
+    title: 'Water-Pressure Cleaning Without Harsh Chemicals',
+    description: 'We avoid crude bleaching powder and corrosive acids, relying on high-pressure water jets, thorough rinsing, and vacuum extraction that leave zero harsh chemical taste or odor in your tanks.',
     icon: 'leaf',
-    badge: 'Food-Grade Safe'
+    badge: 'Clean Water Safe'
   },
   {
-    title: 'Trained, Insured & Safety-Equipped Workforce',
-    description: 'Every technician undergoes rigorous confined-space entry training, height-safety harness certification, and carries personal protective equipment (PPE) complying with industrial safety norms.',
+    title: 'Trained & Safety-Equipped Workforce',
+    description: 'Every technician follows strict confined-space entry procedures, height-safety harness protocols, and wears personal protective equipment (PPE) during tank cleaning operations.',
     icon: 'users',
-    badge: 'Certified Team'
+    badge: 'Trained Team'
   },
   {
     title: 'Rapid Response & Minimal Supply Interruption',

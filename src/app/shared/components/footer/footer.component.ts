@@ -21,16 +21,13 @@ import { IconComponent } from '../icon/icon.component';
                 onerror="this.src='assets/images/logo/company-logo.png'">
             </a>
             <p class="brand-desc">
-              Established in 2006, Alfa Cleaning Systems is Mumbai's premier specialized service provider for mechanized water storage tank cleaning, sludge evacuation, and structural waterproofing.
+              Established in 2006, Alfa Cleaning Systems is Mumbai's premier specialized service provider for mechanized water storage tank cleaning, high-pressure washing, and sludge evacuation.
             </p>
             <div class="gst-tag">
               <app-icon name="shield-check" [size]="16"></app-icon>
               <span>GSTIN: {{ company.gstin }}</span>
             </div>
             <div class="footer-social-links">
-              <a [href]="company.socialLinks?.indiamart" target="_blank" rel="noopener noreferrer" class="social-pill" title="IndiaMART Profile">
-                <span>IndiaMART Verified</span>
-              </a>
               <a [href]="'https://wa.me/' + company.contact.whatsappNumber" target="_blank" rel="noopener noreferrer" class="social-pill whatsapp" title="Chat on WhatsApp">
                 <app-icon name="whatsapp" [size]="14"></app-icon>
                 <span>WhatsApp Helpline</span>
@@ -44,12 +41,12 @@ import { IconComponent } from '../icon/icon.component';
             <ul class="footer-links">
               <li><a href="#services" (click)="scrollTo('#services', $event)">Underground RCC Water Sumps</a></li>
               <li><a href="#services" (click)="scrollTo('#services', $event)">Overhead Rooftop Concrete Tanks</a></li>
-              <li><a href="#services" (click)="scrollTo('#services', $event)">ESR &amp; GSR Municipal Reservoirs</a></li>
+              <li><a href="#services" (click)="scrollTo('#services', $event)">ESR &amp; GSR Water Reservoirs</a></li>
               <li><a href="#services" (click)="scrollTo('#services', $event)">Plastic &amp; Sintex Water Tanks</a></li>
               <li><a href="#services" (click)="scrollTo('#services', $event)">Settling Tanks &amp; Sludge Evacuation</a></li>
               <li><a href="#services" (click)="scrollTo('#services', $event)">Open Well Cleaning &amp; Silt Dredging</a></li>
               <li><a href="#services" (click)="scrollTo('#services', $event)">Mechanized Septic Tank Cleaning</a></li>
-              <li><a href="#services" (click)="scrollTo('#services', $event)">Polymer Structural Waterproofing</a></li>
+              <li><a href="#services" (click)="scrollTo('#services', $event)">Commercial &amp; Industrial Floor Cleaning</a></li>
               <li><a href="#services" (click)="scrollTo('#services', $event)">Building Terrace High-Pressure Wash</a></li>
             </ul>
           </div>
@@ -85,8 +82,8 @@ import { IconComponent } from '../icon/icon.component';
               <div class="f-contact-item">
                 <app-icon name="phone" [size]="16"></app-icon>
                 <div class="f-phones">
-                  <a href="tel:+919821210247">+91 9821210247 (D. Satavase)</a>
                   <a href="tel:+919821620247">+91 9821620247 (P. Nimbalkar)</a>
+                  <a href="tel:+919821210247">+91 9821210247 (D. Satavase)</a>
                 </div>
               </div>
               <div class="f-contact-item">
@@ -172,16 +169,19 @@ import { IconComponent } from '../icon/icon.component';
       .footer-logo {
         display: inline-flex;
         align-items: center;
+        justify-content: center;
+        width: fit-content;
+        align-self: flex-start;
         background: #FFFFFF;
-        padding: 6px 14px;
+        padding: 8px 12px;
         border-radius: var(--radius-md);
         margin-bottom: 1.25rem;
         box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 
         .footer-logo-img {
-          height: 44px;
-          max-width: 200px;
+          height: 50px;
           width: auto;
+          display: block;
           margin-bottom: 0;
           object-fit: contain;
         }

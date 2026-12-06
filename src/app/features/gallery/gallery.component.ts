@@ -278,6 +278,8 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
         width: 100%;
         height: 100%;
         object-fit: cover;
+        object-position: center 35%;
+        image-orientation: from-image;
         display: block;
         transition: transform var(--transition-normal);
       }
