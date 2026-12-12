@@ -18,7 +18,7 @@ export interface RealGalleryItem {
   title: string;
   category: 'underground' | 'overhead' | 'open-well' | 'plastic' | 'settling' | 'terrace' | 'videos';
   categoryLabel: string;
-  imageUrl: string;
+  imageUrl?: string;
   isVideo?: boolean;
   videoUrl?: string;
 }
@@ -29,16 +29,16 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     title: 'Underground Water Tank Cleaning',
     category: 'videos',
     categoryLabel: 'Video',
-    imageUrl: 'assets/images/services/underground-real.jpg',
+    // imageUrl: 'assets/images/services/underground-real.jpg',
     isVideo: true,
     videoUrl: 'assets/videos/whatsapp-video-2023-03-02-at-23.45.45.mp4'
   },
   {
     id: 'vid-2',
-    title: 'Overhead Water Tank Cleaning',
+    title: 'Underground Water Tank Cleaning',
     category: 'videos',
     categoryLabel: 'Video',
-    imageUrl: 'assets/images/services/overhead-real.jpg',
+    // imageUrl: 'assets/images/services/overhead-real.jpg',
     isVideo: true,
     videoUrl: 'assets/videos/whatsapp-video-2023-03-02-at-23.45.49.mp4'
   },
@@ -47,7 +47,7 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     title: 'Floor Cleaning',
     category: 'videos',
     categoryLabel: 'Video',
-    imageUrl: 'assets/images/services/floor-scrubbing-real.jpg',
+    // imageUrl: 'assets/images/services/floor-scrubbing-real.jpg',
     isVideo: true,
     videoUrl: 'assets/videos/floor.mp4'
   },
@@ -80,13 +80,13 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     categoryLabel: 'Underground Tank',
     imageUrl: 'assets/images/real-photos/underground-2.jpeg'
   },
-  {
-    id: 'ug-05',
-    title: 'Underground Tank Cleaning',
-    category: 'underground',
-    categoryLabel: 'Underground Tank',
-    imageUrl: 'assets/images/real-photos/underground-2.jpg'
-  },
+  // {
+  //   id: 'ug-05',
+  //   title: 'Underground Tank Cleaning',
+  //   category: 'underground',
+  //   categoryLabel: 'Underground Tank',
+  //   imageUrl: 'assets/images/real-photos/underground-2.jpg'
+  // },
   {
     id: 'ug-06',
     title: 'Underground Tank Cleaning',
@@ -344,13 +344,6 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     imageUrl: 'assets/images/real-photos/settling-tank-02.jpg'
   },  
   // Terrace & Floor Cleaning
-  {
-    id: 'tr-01',
-    title: 'Floor Cleaning',
-    category: 'terrace',
-    categoryLabel: 'Floor Cleaning',
-    imageUrl: 'assets/images/real-photos/floor-2.jpg'
-  },
   {
     id: 'tr-02',
     title: 'Floor Cleaning',

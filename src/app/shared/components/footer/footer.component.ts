@@ -70,14 +70,14 @@ import { IconComponent } from '../icon/icon.component';
           <!-- Col 4: Contact & Office Coordinates -->
           <div class="footer-col contact-col">
             <h4 class="col-title">Offices &amp; Contact</h4>
-            <div class="footer-contact-items">
-              <div class="f-contact-item">
-                <app-icon name="map-pin" [size]="16"></app-icon>
-                <span><strong>Operations:</strong> {{ company.marketingOffice.full }}</span>
-              </div>
+            <div class="footer-contact-items">             
               <div class="f-contact-item">
                 <app-icon name="building" [size]="16"></app-icon>
                 <span><strong>Head Office:</strong> {{ company.headOffice.full }}</span>
+              </div>
+               <div class="f-contact-item">
+                <app-icon name="map-pin" [size]="16"></app-icon>
+                <span><strong>Operations:</strong> {{ company.marketingOffice.full }}</span>
               </div>
               <div class="f-contact-item">
                 <app-icon name="phone" [size]="16"></app-icon>

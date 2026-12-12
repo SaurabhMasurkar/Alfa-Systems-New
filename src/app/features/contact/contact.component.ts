@@ -36,7 +36,23 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
               </p>
 
               <!-- Partners Direct Contacts -->
-              <div class="partners-block">
+              <div class="partners-block">               
+
+                <div class="partner-item">
+                  <div class="p-icon whatsapp-accent">
+                    <app-icon name="whatsapp" [size]="18"></app-icon>
+                  </div>
+                  <div class="p-info">
+                    <span class="p-role">Operations &amp; Managing Partner</span>
+                    <strong class="p-name">Mr. Padmakar Nimbalkar</strong>
+                    <div class="p-nums">
+                      <a href="tel:+919821620247">+91 9821620247</a>
+                      <span>/</span>
+                      <a href="tel:+919833590247">+91 9833590247</a>
+                    </div>
+                  </div>
+                </div>
+
                 <div class="partner-item">
                   <div class="p-icon">
                     <app-icon name="phone" [size]="18"></app-icon>
@@ -48,21 +64,6 @@ import { IconComponent } from '../../shared/components/icon/icon.component';
                       <a href="tel:+919821210247">+91 9821210247</a>
                       <span>/</span>
                       <a href="tel:+917506267666">+91 7506267666</a>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="partner-item">
-                  <div class="p-icon whatsapp-accent">
-                    <app-icon name="whatsapp" [size]="18"></app-icon>
-                  </div>
-                  <div class="p-info">
-                    <span class="p-role">Operations &amp; Managing Partner (Primary WhatsApp)</span>
-                    <strong class="p-name">Mr. Padmakar Nimbalkar</strong>
-                    <div class="p-nums">
-                      <a href="tel:+919821620247">+91 9821620247</a>
-                      <span>/</span>
-                      <a href="tel:+919833590247">+91 9833590247</a>
                     </div>
                   </div>
                 </div>
