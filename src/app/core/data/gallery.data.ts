@@ -109,13 +109,6 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     imageUrl: 'assets/images/real-photos/underground-4.jpeg'
   },
   {
-    id: 'ug-09',
-    title: 'Underground Tank Cleaning',
-    category: 'underground',
-    categoryLabel: 'Underground Tank',
-    imageUrl: 'assets/images/real-photos/underground-5.jpeg'
-  },
-  {
     id: 'ug-10',
     title: 'Underground Tank Cleaning',
     category: 'underground',
@@ -215,25 +208,11 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     imageUrl: 'assets/images/real-photos/overhead-4.jpeg'
   },
   {
-    id: 'oh-08',
-    title: 'Overhead Tank Cleaning',
-    category: 'overhead',
-    categoryLabel: 'Overhead Tank',
-    imageUrl: 'assets/images/real-photos/overhead-5.jpeg'
-  },
-  {
     id: 'oh-09',
     title: 'Overhead Tank Cleaning',
     category: 'overhead',
     categoryLabel: 'Overhead Tank',
     imageUrl: 'assets/images/real-photos/overhead-6.jpeg'
-  },
-  {
-    id: 'oh-10',
-    title: 'Overhead Tank Cleaning',
-    category: 'overhead',
-    categoryLabel: 'Overhead Tank',
-    imageUrl: 'assets/images/real-photos/overhead-7.jpeg'
   },
   {
     id: 'oh-11',
@@ -265,25 +244,11 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     imageUrl: 'assets/images/real-photos/open-well.jpeg'
   },
   {
-    id: 'ow-02',
-    title: 'Open Well Cleaning',
-    category: 'open-well',
-    categoryLabel: 'Open Well',
-    imageUrl: 'assets/images/real-photos/open-well-1.jpeg'
-  },
-  {
     id: 'ow-03',
     title: 'Open Well Cleaning',
     category: 'open-well',
     categoryLabel: 'Open Well',
     imageUrl: 'assets/images/real-photos/open-well-5.jpeg'
-  },
-  {
-    id: 'ow-04',
-    title: 'Open Well Cleaning',
-    category: 'open-well',
-    categoryLabel: 'Open Well',
-    imageUrl: 'assets/images/real-photos/open-well-6.jpeg'
   },
   {
     id: 'ow-05',
@@ -293,32 +258,11 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     imageUrl: 'assets/images/real-photos/open-well-7.jpeg'
   },
   {
-    id: 'ow-06',
-    title: 'Open Well Cleaning',
-    category: 'open-well',
-    categoryLabel: 'Open Well',
-    imageUrl: 'assets/images/real-photos/open-well-8.jpeg'
-  },
-  {
     id: 'ow-07',
     title: 'Open Well Cleaning',
     category: 'open-well',
     categoryLabel: 'Open Well',
     imageUrl: 'assets/images/real-photos/open-well-10.jpeg'
-  },
-  {
-    id: 'ow-08',
-    title: 'Open Well Cleaning',
-    category: 'open-well',
-    categoryLabel: 'Open Well',
-    imageUrl: 'assets/images/real-photos/open-well-11.jpeg'
-  },
-  {
-    id: 'ow-09',
-    title: 'Open Well Cleaning',
-    category: 'open-well',
-    categoryLabel: 'Open Well',
-    imageUrl: 'assets/images/real-photos/open-well-13.jpeg'
   },
   {
     id: 'ow-10',
@@ -350,34 +294,6 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     imageUrl: 'assets/images/real-photos/plastic.png'
   },
   {
-    id: 'pl-04',
-    title: 'Plastic Tank Cleaning',
-    category: 'plastic',
-    categoryLabel: 'Plastic Tank',
-    imageUrl: 'assets/images/real-photos/plastic-2.jpeg'
-  },
-  {
-    id: 'pl-05',
-    title: 'Plastic Tank Cleaning',
-    category: 'plastic',
-    categoryLabel: 'Plastic Tank',
-    imageUrl: 'assets/images/real-photos/plastic-2.jpg'
-  },
-  {
-    id: 'pl-06',
-    title: 'Plastic Tank Cleaning',
-    category: 'plastic',
-    categoryLabel: 'Plastic Tank',
-    imageUrl: 'assets/images/real-photos/plastic-3.jpeg'
-  },
-  {
-    id: 'pl-07',
-    title: 'Plastic Tank Cleaning',
-    category: 'plastic',
-    categoryLabel: 'Plastic Tank',
-    imageUrl: 'assets/images/real-photos/plastic-4.jpeg'
-  },
-  {
     id: 'pl-08',
     title: 'Plastic Tank Cleaning',
     category: 'plastic',
@@ -405,13 +321,6 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     categoryLabel: 'Plastic Tank',
     imageUrl: 'assets/images/real-photos/plastic-8.jpeg'
   },
-  {
-    id: 'pl-12',
-    title: 'Plastic Tank Cleaning',
-    category: 'plastic',
-    categoryLabel: 'Plastic Tank',
-    imageUrl: 'assets/images/real-photos/plastic-tank-2.jpeg'
-  },
   // Settling Tanks
   {
     id: 'st-01',
@@ -419,13 +328,6 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     category: 'settling',
     categoryLabel: 'Settling Tank',
     imageUrl: 'assets/images/real-photos/settling.jpg'
-  },
-  {
-    id: 'st-02',
-    title: 'Settling Tank Cleaning',
-    category: 'settling',
-    categoryLabel: 'Settling Tank',
-    imageUrl: 'assets/images/real-photos/settling-tank.jpeg'
   },
   {
     id: 'st-03',
@@ -440,21 +342,7 @@ export const REAL_GALLERY_DATA: RealGalleryItem[] = [
     category: 'settling',
     categoryLabel: 'Settling Tank',
     imageUrl: 'assets/images/real-photos/settling-tank-02.jpg'
-  },
-  {
-    id: 'st-05',
-    title: 'Settling Tank Cleaning',
-    category: 'settling',
-    categoryLabel: 'Settling Tank',
-    imageUrl: 'assets/images/real-photos/settling-tank-1.jpg'
-  },
-  {
-    id: 'st-06',
-    title: 'Settling Tank Cleaning',
-    category: 'settling',
-    categoryLabel: 'Settling Tank',
-    imageUrl: 'assets/images/real-photos/settling-tank-4.jpeg'
-  },
+  },  
   // Terrace & Floor Cleaning
   {
     id: 'tr-01',
